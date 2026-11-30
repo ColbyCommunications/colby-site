@@ -166,7 +166,7 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/ColbyCommunications/colby-college-theme-inertia",
-                "reference": "481aca2a3d88237dcc52bb89759d0c8c71ae8245"
+                "reference": "d5c27fc7f50e43d458ea625eb1768f8abc951177"
             },
             "require": {
                 "boxybird/inertia-wordpress": "^0.5.6",
@@ -184,7 +184,7 @@
             "keywords": [
                 "wordpress"
             ],
-            "time": "2026-11-20T20:21:05+00:00"
+            "time": "2026-11-30T18:04:04+00:00"
         },
         {
             "name": "colbycommunications/colby-its-status",
@@ -590,35 +590,30 @@
         },
         {
             "name": "gettext/gettext",
-            "version": "4.x-dev",
+            "version": "v5.7.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/php-gettext/Gettext.git",
-                "reference": "d5b707149f6cf056b375ad50d2d0224102038ce6"
+                "reference": "543d1a4f1000400e121c54b3d23142388ac4e6f3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/php-gettext/Gettext/zipball/d5b707149f6cf056b375ad50d2d0224102038ce6",
-                "reference": "d5b707149f6cf056b375ad50d2d0224102038ce6",
+                "url": "https://api.github.com/repos/php-gettext/Gettext/zipball/543d1a4f1000400e121c54b3d23142388ac4e6f3",
+                "reference": "543d1a4f1000400e121c54b3d23142388ac4e6f3",
                 "shasum": ""
             },
             "require": {
                 "gettext/languages": "^2.3",
-                "php": ">=5.4.0"
+                "php": "^7.2|^8.0"
             },
             "require-dev": {
-                "illuminate/view": "^5.0.x-dev",
-                "phpunit/phpunit": "^4.8|^5.7|^6.5",
-                "squizlabs/php_codesniffer": "^3.0",
-                "symfony/yaml": "~2",
-                "twig/extensions": "*",
-                "twig/twig": "^1.31|^2.0"
-            },
-            "suggest": {
-                "illuminate/view": "Is necessary if you want to use the Blade extractor",
-                "symfony/yaml": "Is necessary if you want to use the Yaml extractor/generator",
-                "twig/extensions": "Is necessary if you want to use the Twig extractor",
-                "twig/twig": "Is necessary if you want to use the Twig extractor"
+                "brick/varexporter": "^0.3.5",
+                "friendsofphp/php-cs-fixer": "^3.2",
+                "oscarotero/php-cs-fixer-config": "^2.0",
+                "phpstan/phpstan": "^1|^2",
+                "phpunit/phpunit": "^8.0|^9.0",
+                "rector/rector": "^1|^2",
+                "squizlabs/php_codesniffer": "^3.0"
             },
             "type": "library",
             "autoload": {
@@ -639,7 +634,7 @@
                 }
             ],
             "description": "PHP gettext manager",
-            "homepage": "https://github.com/oscarotero/Gettext",
+            "homepage": "https://github.com/php-gettext/Gettext",
             "keywords": [
                 "JS",
                 "gettext",
@@ -650,8 +645,8 @@
             ],
             "support": {
                 "email": "oom@oscarotero.com",
-                "issues": "https://github.com/oscarotero/Gettext/issues",
-                "source": "https://github.com/php-gettext/Gettext/tree/4.x"
+                "issues": "https://github.com/php-gettext/Gettext/issues",
+                "source": "https://github.com/php-gettext/Gettext/tree/v5.7.4"
             },
             "funding": [
                 {
@@ -667,7 +662,7 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-11-18T12:39:25+00:00"
+            "time": "2026-11-20T19:26:10+00:00"
         },
         {
             "name": "gettext/languages",
@@ -743,6 +738,65 @@
                 }
             ],
             "time": "2026-02-23T14:05:50+00:00"
+        },
+        {
+            "name": "gettext/php-scanner",
+            "version": "v2.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/php-gettext/PHP-Scanner.git",
+                "reference": "c603659f287358f9feb0f9033c2cb92b516fc7ba"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/php-gettext/PHP-Scanner/zipball/c603659f287358f9feb0f9033c2cb92b516fc7ba",
+                "reference": "c603659f287358f9feb0f9033c2cb92b516fc7ba",
+                "shasum": ""
+            },
+            "require": {
+                "gettext/gettext": "^5.5.0",
+                "nikic/php-parser": "^4.18 || ^5",
+                "php": ">=7.2"
+            },
+            "require-dev": {
+                "friendsofphp/php-cs-fixer": "^3",
+                "oscarotero/php-cs-fixer-config": "^2",
+                "phpunit/phpunit": "^8.5 || ^9",
+                "squizlabs/php_codesniffer": "^3.0"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Gettext\\Scanner\\": "src"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Oscar Otero",
+                    "email": "oom@oscarotero.com",
+                    "homepage": "http://oscarotero.com",
+                    "role": "Developer"
+                }
+            ],
+            "description": "PHP scanner for gettext",
+            "homepage": "https://github.com/php-gettext/PHP-Scanner",
+            "keywords": [
+                "gettext",
+                "i18n",
+                "php",
+                "scanner",
+                "translation"
+            ],
+            "support": {
+                "email": "oom@oscarotero.com",
+                "issues": "https://github.com/php-gettext/PHP-Scanner/issues",
+                "source": "https://github.com/php-gettext/PHP-Scanner/tree/v2.1.0"
+            },
+            "time": "2026-11-23T17:42:59+00:00"
         },
         {
             "name": "graham-campbell/result-type",
@@ -915,12 +969,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/mck89/peast.git",
-                "reference": "e6c41a0632434fe9f63122cac5a79effc17137aa"
+                "reference": "53b82702c25d709b4d51d10709412e090f6eb878"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mck89/peast/zipball/e6c41a0632434fe9f63122cac5a79effc17137aa",
-                "reference": "e6c41a0632434fe9f63122cac5a79effc17137aa",
+                "url": "https://api.github.com/repos/mck89/peast/zipball/53b82702c25d709b4d51d10709412e090f6eb878",
+                "reference": "53b82702c25d709b4d51d10709412e090f6eb878",
                 "shasum": ""
             },
             "require": {
@@ -935,7 +989,7 @@
             "type": "library",
             "extra": {
                 "branch-alias": {
-                    "dev-master": "1.18.2-dev"
+                    "dev-master": "1.18.3-dev"
                 }
             },
             "autoload": {
@@ -958,7 +1012,7 @@
                 "issues": "https://github.com/mck89/peast/issues",
                 "source": "https://github.com/mck89/peast/tree/master"
             },
-            "time": "2026-09-29T07:14:25+00:00"
+            "time": "2026-11-25T12:29:06+00:00"
         },
         {
             "name": "mustache/mustache",
@@ -1064,12 +1118,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/nikic/PHP-Parser.git",
-                "reference": "679d41ede0ad4236c22dbb52155aaa1b159b4d5c"
+                "reference": "377f3b96a04cfd9fc0a787daf34be7eddda0fdc0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/679d41ede0ad4236c22dbb52155aaa1b159b4d5c",
-                "reference": "679d41ede0ad4236c22dbb52155aaa1b159b4d5c",
+                "url": "https://api.github.com/repos/nikic/PHP-Parser/zipball/377f3b96a04cfd9fc0a787daf34be7eddda0fdc0",
+                "reference": "377f3b96a04cfd9fc0a787daf34be7eddda0fdc0",
                 "shasum": ""
             },
             "require": {
@@ -1114,7 +1168,7 @@
                 "issues": "https://github.com/nikic/PHP-Parser/issues",
                 "source": "https://github.com/nikic/PHP-Parser/tree/master"
             },
-            "time": "2026-11-05T11:53:56+00:00"
+            "time": "2026-11-28T18:15:07+00:00"
         },
         {
             "name": "paragonie/constant_time_encoding",
@@ -1316,12 +1370,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpseclib/phpseclib.git",
-                "reference": "d7ad5393d78b563a36271c30d1492c88696d9c1b"
+                "reference": "d972057ef25e697933fd8182121652a243968475"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpseclib/phpseclib/zipball/d7ad5393d78b563a36271c30d1492c88696d9c1b",
-                "reference": "d7ad5393d78b563a36271c30d1492c88696d9c1b",
+                "url": "https://api.github.com/repos/phpseclib/phpseclib/zipball/d972057ef25e697933fd8182121652a243968475",
+                "reference": "d972057ef25e697933fd8182121652a243968475",
                 "shasum": ""
             },
             "require": {
@@ -1418,7 +1472,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-20T13:52:43+00:00"
+            "time": "2026-11-30T14:44:33+00:00"
         },
         {
             "name": "psr/container",
@@ -1560,12 +1614,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/console.git",
-                "reference": "0c0bc13c6d0d2b07e5aa7dbac9a2199d06eac391"
+                "reference": "dcf2f30d6557a1a3a86e202d7845ba8642275827"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/console/zipball/0c0bc13c6d0d2b07e5aa7dbac9a2199d06eac391",
-                "reference": "0c0bc13c6d0d2b07e5aa7dbac9a2199d06eac391",
+                "url": "https://api.github.com/repos/symfony/console/zipball/dcf2f30d6557a1a3a86e202d7845ba8642275827",
+                "reference": "dcf2f30d6557a1a3a86e202d7845ba8642275827",
                 "shasum": ""
             },
             "require": {
@@ -1650,7 +1704,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-19T16:57:14+00:00"
+            "time": "2026-11-29T20:20:07+00:00"
         },
         {
             "name": "symfony/deprecation-contracts",
@@ -1658,12 +1712,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/deprecation-contracts.git",
-                "reference": "feb1edf4e546af3b85c5caebe8359a20db230ca3"
+                "reference": "7e56e1ffaf1cf1e989d55abfc47e122b330139f1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/deprecation-contracts/zipball/feb1edf4e546af3b85c5caebe8359a20db230ca3",
-                "reference": "feb1edf4e546af3b85c5caebe8359a20db230ca3",
+                "url": "https://api.github.com/repos/symfony/deprecation-contracts/zipball/7e56e1ffaf1cf1e989d55abfc47e122b330139f1",
+                "reference": "7e56e1ffaf1cf1e989d55abfc47e122b330139f1",
                 "shasum": ""
             },
             "require": {
@@ -1677,7 +1731,7 @@
                     "name": "symfony/contracts"
                 },
                 "branch-alias": {
-                    "dev-main": "3.8-dev"
+                    "dev-main": "3.9-dev"
                 }
             },
             "autoload": {
@@ -1722,7 +1776,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-09-16T14:15:10+00:00"
+            "time": "2026-11-27T12:42:33+00:00"
         },
         {
             "name": "symfony/polyfill-ctype",
@@ -2154,12 +2208,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/service-contracts.git",
-                "reference": "052852a96fd5e5ebdb617dba22031e41a3300fb5"
+                "reference": "85109fcb00d30a12551a77cc4a0e04ed3f41bc7c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/service-contracts/zipball/052852a96fd5e5ebdb617dba22031e41a3300fb5",
-                "reference": "052852a96fd5e5ebdb617dba22031e41a3300fb5",
+                "url": "https://api.github.com/repos/symfony/service-contracts/zipball/85109fcb00d30a12551a77cc4a0e04ed3f41bc7c",
+                "reference": "85109fcb00d30a12551a77cc4a0e04ed3f41bc7c",
                 "shasum": ""
             },
             "require": {
@@ -2178,7 +2232,7 @@
                     "name": "symfony/contracts"
                 },
                 "branch-alias": {
-                    "dev-main": "3.8-dev"
+                    "dev-main": "3.9-dev"
                 }
             },
             "autoload": {
@@ -2234,7 +2288,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-20T17:38:25+00:00"
+            "time": "2026-11-27T12:42:33+00:00"
         },
         {
             "name": "symfony/string",
@@ -2242,12 +2296,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/symfony/string.git",
-                "reference": "8dff7da3a56638f1d189c5368183294102de4ced"
+                "reference": "93c0ef02c1548d3b9498e8c4cc92f77106ca5d46"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/symfony/string/zipball/8dff7da3a56638f1d189c5368183294102de4ced",
-                "reference": "8dff7da3a56638f1d189c5368183294102de4ced",
+                "url": "https://api.github.com/repos/symfony/string/zipball/93c0ef02c1548d3b9498e8c4cc92f77106ca5d46",
+                "reference": "93c0ef02c1548d3b9498e8c4cc92f77106ca5d46",
                 "shasum": ""
             },
             "require": {
@@ -2325,7 +2379,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-23T16:51:52+00:00"
+            "time": "2026-11-25T18:09:18+00:00"
         },
         {
             "name": "symfony/var-dumper",
@@ -2528,12 +2582,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/twigphp/Twig.git",
-                "reference": "31667a0ff8e37a90d5253d5f8b633b46c1b55ee7"
+                "reference": "6a8d31536b457344adba05a6f07aa5d10b3929a9"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/twigphp/Twig/zipball/31667a0ff8e37a90d5253d5f8b633b46c1b55ee7",
-                "reference": "31667a0ff8e37a90d5253d5f8b633b46c1b55ee7",
+                "url": "https://api.github.com/repos/twigphp/Twig/zipball/6a8d31536b457344adba05a6f07aa5d10b3929a9",
+                "reference": "6a8d31536b457344adba05a6f07aa5d10b3929a9",
                 "shasum": ""
             },
             "require": {
@@ -2601,7 +2655,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-18T07:30:45+00:00"
+            "time": "2026-11-24T12:49:17+00:00"
         },
         {
             "name": "vlucas/phpdotenv",
@@ -2609,12 +2663,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpdotenv/phpdotenv.git",
-                "reference": "96149103e62ac67e915f6d2ef59b72dee2e011e0"
+                "reference": "ba37876e98122ca15151247ce1187d20ee8bf4e0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpdotenv/phpdotenv/zipball/96149103e62ac67e915f6d2ef59b72dee2e011e0",
-                "reference": "96149103e62ac67e915f6d2ef59b72dee2e011e0",
+                "url": "https://api.github.com/repos/phpdotenv/phpdotenv/zipball/ba37876e98122ca15151247ce1187d20ee8bf4e0",
+                "reference": "ba37876e98122ca15151247ce1187d20ee8bf4e0",
                 "shasum": ""
             },
             "require": {
@@ -2686,7 +2740,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-10-25T16:26:19+00:00"
+            "time": "2026-11-23T00:53:11+00:00"
         },
         {
             "name": "wp-cli/ability-command",
@@ -2694,12 +2748,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/ability-command.git",
-                "reference": "87e8e59de3929fb7bc28db0b5d25373d4da187a1"
+                "reference": "65484cd651e52f48a0d391c9cf9bbff55618d523"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/ability-command/zipball/87e8e59de3929fb7bc28db0b5d25373d4da187a1",
-                "reference": "87e8e59de3929fb7bc28db0b5d25373d4da187a1",
+                "url": "https://api.github.com/repos/wp-cli/ability-command/zipball/65484cd651e52f48a0d391c9cf9bbff55618d523",
+                "reference": "65484cd651e52f48a0d391c9cf9bbff55618d523",
                 "shasum": ""
             },
             "require": {
@@ -2747,7 +2801,7 @@
                 "issues": "https://github.com/wp-cli/ability-command/issues",
                 "source": "https://github.com/wp-cli/ability-command/tree/main"
             },
-            "time": "2026-11-16T14:44:33+00:00"
+            "time": "2026-11-23T15:43:53+00:00"
         },
         {
             "name": "wp-cli/ai-command",
@@ -2755,12 +2809,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/ai-command.git",
-                "reference": "9acb311cd4c1807ef857d4861b3a3efe7ea57767"
+                "reference": "3b90d647e08320330ed73bd1e0a696020b0b0587"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/ai-command/zipball/9acb311cd4c1807ef857d4861b3a3efe7ea57767",
-                "reference": "9acb311cd4c1807ef857d4861b3a3efe7ea57767",
+                "url": "https://api.github.com/repos/wp-cli/ai-command/zipball/3b90d647e08320330ed73bd1e0a696020b0b0587",
+                "reference": "3b90d647e08320330ed73bd1e0a696020b0b0587",
                 "shasum": ""
             },
             "require": {
@@ -2807,7 +2861,7 @@
                 "issues": "https://github.com/wp-cli/ai-command/issues",
                 "source": "https://github.com/wp-cli/ai-command/tree/main"
             },
-            "time": "2026-11-14T01:39:01+00:00"
+            "time": "2026-11-23T15:43:51+00:00"
         },
         {
             "name": "wp-cli/block-command",
@@ -2815,12 +2869,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/block-command.git",
-                "reference": "77938a4546ccda1a539fb05fadb9891ee4df886a"
+                "reference": "83a456e37f8d528beb189d83d2c860e1181f714e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/block-command/zipball/77938a4546ccda1a539fb05fadb9891ee4df886a",
-                "reference": "77938a4546ccda1a539fb05fadb9891ee4df886a",
+                "url": "https://api.github.com/repos/wp-cli/block-command/zipball/83a456e37f8d528beb189d83d2c860e1181f714e",
+                "reference": "83a456e37f8d528beb189d83d2c860e1181f714e",
                 "shasum": ""
             },
             "require": {
@@ -2885,7 +2939,7 @@
                 "issues": "https://github.com/wp-cli/block-command/issues",
                 "source": "https://github.com/wp-cli/block-command/tree/main"
             },
-            "time": "2026-11-09T04:24:02+00:00"
+            "time": "2026-11-23T15:44:02+00:00"
         },
         {
             "name": "wp-cli/cache-command",
@@ -2893,12 +2947,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/cache-command.git",
-                "reference": "208cfed31934b386d98ee68825ebe51bb154ae23"
+                "reference": "87945584f64e70cf0dae7f51fa671e4607608152"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/cache-command/zipball/208cfed31934b386d98ee68825ebe51bb154ae23",
-                "reference": "208cfed31934b386d98ee68825ebe51bb154ae23",
+                "url": "https://api.github.com/repos/wp-cli/cache-command/zipball/87945584f64e70cf0dae7f51fa671e4607608152",
+                "reference": "87945584f64e70cf0dae7f51fa671e4607608152",
                 "shasum": ""
             },
             "require": {
@@ -2965,7 +3019,7 @@
                 "issues": "https://github.com/wp-cli/cache-command/issues",
                 "source": "https://github.com/wp-cli/cache-command/tree/main"
             },
-            "time": "2026-11-14T01:39:20+00:00"
+            "time": "2026-11-23T15:44:04+00:00"
         },
         {
             "name": "wp-cli/checksum-command",
@@ -2973,12 +3027,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/checksum-command.git",
-                "reference": "058f71941fcd3195f3f7259d7037533645629fbe"
+                "reference": "3e0b2ec723fc36dcbb9e851d915e11bd563d7d4d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/checksum-command/zipball/058f71941fcd3195f3f7259d7037533645629fbe",
-                "reference": "058f71941fcd3195f3f7259d7037533645629fbe",
+                "url": "https://api.github.com/repos/wp-cli/checksum-command/zipball/3e0b2ec723fc36dcbb9e851d915e11bd563d7d4d",
+                "reference": "3e0b2ec723fc36dcbb9e851d915e11bd563d7d4d",
                 "shasum": ""
             },
             "require": {
@@ -3025,7 +3079,7 @@
                 "issues": "https://github.com/wp-cli/checksum-command/issues",
                 "source": "https://github.com/wp-cli/checksum-command/tree/main"
             },
-            "time": "2026-11-09T04:24:05+00:00"
+            "time": "2026-11-23T15:44:07+00:00"
         },
         {
             "name": "wp-cli/config-command",
@@ -3033,12 +3087,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/config-command.git",
-                "reference": "4aa2be27cf3331090d4880e69a9a46f5fde40087"
+                "reference": "d1908a6023d059f07479cadb96da6013aaf0cdd8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/config-command/zipball/4aa2be27cf3331090d4880e69a9a46f5fde40087",
-                "reference": "4aa2be27cf3331090d4880e69a9a46f5fde40087",
+                "url": "https://api.github.com/repos/wp-cli/config-command/zipball/d1908a6023d059f07479cadb96da6013aaf0cdd8",
+                "reference": "d1908a6023d059f07479cadb96da6013aaf0cdd8",
                 "shasum": ""
             },
             "require": {
@@ -3102,7 +3156,7 @@
                 "issues": "https://github.com/wp-cli/config-command/issues",
                 "source": "https://github.com/wp-cli/config-command/tree/main"
             },
-            "time": "2026-11-09T04:24:06+00:00"
+            "time": "2026-11-23T15:44:10+00:00"
         },
         {
             "name": "wp-cli/core-command",
@@ -3110,12 +3164,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/core-command.git",
-                "reference": "cfc2ba42351a6d50e3c982eff305abcd0b8bbf9d"
+                "reference": "9a5eaf61aaba4b61feb1ad8757d09137b4126172"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/core-command/zipball/cfc2ba42351a6d50e3c982eff305abcd0b8bbf9d",
-                "reference": "cfc2ba42351a6d50e3c982eff305abcd0b8bbf9d",
+                "url": "https://api.github.com/repos/wp-cli/core-command/zipball/9a5eaf61aaba4b61feb1ad8757d09137b4126172",
+                "reference": "9a5eaf61aaba4b61feb1ad8757d09137b4126172",
                 "shasum": ""
             },
             "require": {
@@ -3175,7 +3229,7 @@
                 "issues": "https://github.com/wp-cli/core-command/issues",
                 "source": "https://github.com/wp-cli/core-command/tree/main"
             },
-            "time": "2026-11-09T04:24:07+00:00"
+            "time": "2026-11-23T15:44:12+00:00"
         },
         {
             "name": "wp-cli/cron-command",
@@ -3183,12 +3237,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/cron-command.git",
-                "reference": "a61a22d34f43feb81da5c39300a08fc362aed034"
+                "reference": "e681011af8f5997ff0230d84f8178990353b01fc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/cron-command/zipball/a61a22d34f43feb81da5c39300a08fc362aed034",
-                "reference": "a61a22d34f43feb81da5c39300a08fc362aed034",
+                "url": "https://api.github.com/repos/wp-cli/cron-command/zipball/e681011af8f5997ff0230d84f8178990353b01fc",
+                "reference": "e681011af8f5997ff0230d84f8178990353b01fc",
                 "shasum": ""
             },
             "require": {
@@ -3245,7 +3299,7 @@
                 "issues": "https://github.com/wp-cli/cron-command/issues",
                 "source": "https://github.com/wp-cli/cron-command/tree/main"
             },
-            "time": "2026-11-09T04:24:09+00:00"
+            "time": "2026-11-23T15:44:15+00:00"
         },
         {
             "name": "wp-cli/db-command",
@@ -3253,12 +3307,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/db-command.git",
-                "reference": "1af3374398e9d87d8c6d5caf95fc9aa382c4dd5b"
+                "reference": "bb7d457eee101315bc2309643e8092bf83da6e19"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/db-command/zipball/1af3374398e9d87d8c6d5caf95fc9aa382c4dd5b",
-                "reference": "1af3374398e9d87d8c6d5caf95fc9aa382c4dd5b",
+                "url": "https://api.github.com/repos/wp-cli/db-command/zipball/bb7d457eee101315bc2309643e8092bf83da6e19",
+                "reference": "bb7d457eee101315bc2309643e8092bf83da6e19",
                 "shasum": ""
             },
             "require": {
@@ -3289,7 +3343,10 @@
                     "db search",
                     "db tables",
                     "db size",
-                    "db columns"
+                    "db columns",
+                    "db status",
+                    "db users",
+                    "db users create"
                 ],
                 "branch-alias": {
                     "dev-main": "3.x-dev"
@@ -3320,7 +3377,7 @@
                 "issues": "https://github.com/wp-cli/db-command/issues",
                 "source": "https://github.com/wp-cli/db-command/tree/main"
             },
-            "time": "2026-11-17T20:35:52+00:00"
+            "time": "2026-11-25T10:48:45+00:00"
         },
         {
             "name": "wp-cli/embed-command",
@@ -3328,12 +3385,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/embed-command.git",
-                "reference": "352744fc1e4035b4c0978c5b1a3536ec8398803a"
+                "reference": "db31248f02c62989c8321a6ee00344efe55a5856"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/embed-command/zipball/352744fc1e4035b4c0978c5b1a3536ec8398803a",
-                "reference": "352744fc1e4035b4c0978c5b1a3536ec8398803a",
+                "url": "https://api.github.com/repos/wp-cli/embed-command/zipball/db31248f02c62989c8321a6ee00344efe55a5856",
+                "reference": "db31248f02c62989c8321a6ee00344efe55a5856",
                 "shasum": ""
             },
             "require": {
@@ -3388,7 +3445,7 @@
                 "issues": "https://github.com/wp-cli/embed-command/issues",
                 "source": "https://github.com/wp-cli/embed-command/tree/main"
             },
-            "time": "2026-11-09T04:24:14+00:00"
+            "time": "2026-11-23T15:44:26+00:00"
         },
         {
             "name": "wp-cli/entity-command",
@@ -3396,12 +3453,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/entity-command.git",
-                "reference": "794bc5bbd36e68c36448ab6e6b0aad531bbc358f"
+                "reference": "0e4da2335721becc68cdfbdf7096652ce7e99aaa"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/entity-command/zipball/794bc5bbd36e68c36448ab6e6b0aad531bbc358f",
-                "reference": "794bc5bbd36e68c36448ab6e6b0aad531bbc358f",
+                "url": "https://api.github.com/repos/wp-cli/entity-command/zipball/0e4da2335721becc68cdfbdf7096652ce7e99aaa",
+                "reference": "0e4da2335721becc68cdfbdf7096652ce7e99aaa",
                 "shasum": ""
             },
             "require": {
@@ -3692,7 +3749,7 @@
                 "issues": "https://github.com/wp-cli/entity-command/issues",
                 "source": "https://github.com/wp-cli/entity-command/tree/main"
             },
-            "time": "2026-11-09T04:24:16+00:00"
+            "time": "2026-11-25T12:39:46+00:00"
         },
         {
             "name": "wp-cli/eval-command",
@@ -3700,12 +3757,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/eval-command.git",
-                "reference": "b0d6dfd5ab908495dd7b473f676bcde20523a866"
+                "reference": "3c1847e198e2c885681a472636310e2bb15c3dbc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/eval-command/zipball/b0d6dfd5ab908495dd7b473f676bcde20523a866",
-                "reference": "b0d6dfd5ab908495dd7b473f676bcde20523a866",
+                "url": "https://api.github.com/repos/wp-cli/eval-command/zipball/3c1847e198e2c885681a472636310e2bb15c3dbc",
+                "reference": "3c1847e198e2c885681a472636310e2bb15c3dbc",
                 "shasum": ""
             },
             "require": {
@@ -3751,7 +3808,7 @@
                 "issues": "https://github.com/wp-cli/eval-command/issues",
                 "source": "https://github.com/wp-cli/eval-command/tree/main"
             },
-            "time": "2026-11-09T04:24:17+00:00"
+            "time": "2026-11-23T15:44:30+00:00"
         },
         {
             "name": "wp-cli/export-command",
@@ -3759,12 +3816,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/export-command.git",
-                "reference": "1fc05f3f616ae36bf0566e52e9b5e9d9033d62b7"
+                "reference": "defae0dc7618b0df2eb7074a2af3515a10a6a0a8"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/export-command/zipball/1fc05f3f616ae36bf0566e52e9b5e9d9033d62b7",
-                "reference": "1fc05f3f616ae36bf0566e52e9b5e9d9033d62b7",
+                "url": "https://api.github.com/repos/wp-cli/export-command/zipball/defae0dc7618b0df2eb7074a2af3515a10a6a0a8",
+                "reference": "defae0dc7618b0df2eb7074a2af3515a10a6a0a8",
                 "shasum": ""
             },
             "require": {
@@ -3815,7 +3872,7 @@
                 "issues": "https://github.com/wp-cli/export-command/issues",
                 "source": "https://github.com/wp-cli/export-command/tree/main"
             },
-            "time": "2026-11-09T04:24:18+00:00"
+            "time": "2026-11-23T15:44:32+00:00"
         },
         {
             "name": "wp-cli/extension-command",
@@ -3823,12 +3880,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/extension-command.git",
-                "reference": "4ae2e18dfba7af2218cffcdb7a50fa1c66e17db3"
+                "reference": "eb65dc98999ac3b6930e9c3c54ee5e11af4feaf0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/extension-command/zipball/4ae2e18dfba7af2218cffcdb7a50fa1c66e17db3",
-                "reference": "4ae2e18dfba7af2218cffcdb7a50fa1c66e17db3",
+                "url": "https://api.github.com/repos/wp-cli/extension-command/zipball/eb65dc98999ac3b6930e9c3c54ee5e11af4feaf0",
+                "reference": "eb65dc98999ac3b6930e9c3c54ee5e11af4feaf0",
                 "shasum": ""
             },
             "require": {
@@ -3929,7 +3986,7 @@
                 "issues": "https://github.com/wp-cli/extension-command/issues",
                 "source": "https://github.com/wp-cli/extension-command/tree/main"
             },
-            "time": "2026-11-09T04:24:20+00:00"
+            "time": "2026-11-26T10:24:04+00:00"
         },
         {
             "name": "wp-cli/i18n-command",
@@ -3937,17 +3994,18 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/i18n-command.git",
-                "reference": "40fed2f8dd0d3cebccdd87b60a39ad6703e34316"
+                "reference": "3ec0f7ba6939953b4a2cbde248aa05a5f6d4ba2d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/i18n-command/zipball/40fed2f8dd0d3cebccdd87b60a39ad6703e34316",
-                "reference": "40fed2f8dd0d3cebccdd87b60a39ad6703e34316",
+                "url": "https://api.github.com/repos/wp-cli/i18n-command/zipball/3ec0f7ba6939953b4a2cbde248aa05a5f6d4ba2d",
+                "reference": "3ec0f7ba6939953b4a2cbde248aa05a5f6d4ba2d",
                 "shasum": ""
             },
             "require": {
                 "eftec/bladeone": "3.52",
-                "gettext/gettext": "^4.8",
+                "gettext/gettext": "^5.7.4",
+                "gettext/php-scanner": "^2.1",
                 "mck89/peast": "^1.13.11",
                 "wp-cli/wp-cli": "^3.0"
             },
@@ -4000,7 +4058,7 @@
                 "issues": "https://github.com/wp-cli/i18n-command/issues",
                 "source": "https://github.com/wp-cli/i18n-command/tree/main"
             },
-            "time": "2026-11-09T04:24:23+00:00"
+            "time": "2026-11-26T14:40:46+00:00"
         },
         {
             "name": "wp-cli/import-command",
@@ -4008,12 +4066,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/import-command.git",
-                "reference": "b9c6c8f6af8ffcca06da77914db5237578c57e64"
+                "reference": "be7df3a2b93c59de04bcf0a23e3b778a9f34e99e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/import-command/zipball/b9c6c8f6af8ffcca06da77914db5237578c57e64",
-                "reference": "b9c6c8f6af8ffcca06da77914db5237578c57e64",
+                "url": "https://api.github.com/repos/wp-cli/import-command/zipball/be7df3a2b93c59de04bcf0a23e3b778a9f34e99e",
+                "reference": "be7df3a2b93c59de04bcf0a23e3b778a9f34e99e",
                 "shasum": ""
             },
             "require": {
@@ -4062,7 +4120,7 @@
                 "issues": "https://github.com/wp-cli/import-command/issues",
                 "source": "https://github.com/wp-cli/import-command/tree/main"
             },
-            "time": "2026-11-09T04:24:24+00:00"
+            "time": "2026-11-23T15:44:42+00:00"
         },
         {
             "name": "wp-cli/language-command",
@@ -4070,12 +4128,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/language-command.git",
-                "reference": "7eb7467c73d83e3be542352868863c9fb1727063"
+                "reference": "90caba942c9ad0cb9f6389e0dadc28eae4282933"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/language-command/zipball/7eb7467c73d83e3be542352868863c9fb1727063",
-                "reference": "7eb7467c73d83e3be542352868863c9fb1727063",
+                "url": "https://api.github.com/repos/wp-cli/language-command/zipball/90caba942c9ad0cb9f6389e0dadc28eae4282933",
+                "reference": "90caba942c9ad0cb9f6389e0dadc28eae4282933",
                 "shasum": ""
             },
             "require": {
@@ -4143,7 +4201,7 @@
                 "issues": "https://github.com/wp-cli/language-command/issues",
                 "source": "https://github.com/wp-cli/language-command/tree/main"
             },
-            "time": "2026-11-09T04:24:25+00:00"
+            "time": "2026-11-23T15:44:44+00:00"
         },
         {
             "name": "wp-cli/maintenance-mode-command",
@@ -4151,12 +4209,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/maintenance-mode-command.git",
-                "reference": "0d3096b9ba4a365a2b371c074700df827a104c4c"
+                "reference": "91f47a81d0b737a2599c424d92f39a3fd9ea1baf"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/maintenance-mode-command/zipball/0d3096b9ba4a365a2b371c074700df827a104c4c",
-                "reference": "0d3096b9ba4a365a2b371c074700df827a104c4c",
+                "url": "https://api.github.com/repos/wp-cli/maintenance-mode-command/zipball/91f47a81d0b737a2599c424d92f39a3fd9ea1baf",
+                "reference": "91f47a81d0b737a2599c424d92f39a3fd9ea1baf",
                 "shasum": ""
             },
             "require": {
@@ -4205,7 +4263,7 @@
                 "issues": "https://github.com/wp-cli/maintenance-mode-command/issues",
                 "source": "https://github.com/wp-cli/maintenance-mode-command/tree/main"
             },
-            "time": "2026-11-09T04:24:27+00:00"
+            "time": "2026-11-23T15:44:47+00:00"
         },
         {
             "name": "wp-cli/media-command",
@@ -4213,12 +4271,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/media-command.git",
-                "reference": "136c6ea8a5939c2c6760c62554ff07a931340ce1"
+                "reference": "39d5245631a169e92e909a4283bc6e49d174436a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/media-command/zipball/136c6ea8a5939c2c6760c62554ff07a931340ce1",
-                "reference": "136c6ea8a5939c2c6760c62554ff07a931340ce1",
+                "url": "https://api.github.com/repos/wp-cli/media-command/zipball/39d5245631a169e92e909a4283bc6e49d174436a",
+                "reference": "39d5245631a169e92e909a4283bc6e49d174436a",
                 "shasum": ""
             },
             "require": {
@@ -4271,7 +4329,7 @@
                 "issues": "https://github.com/wp-cli/media-command/issues",
                 "source": "https://github.com/wp-cli/media-command/tree/main"
             },
-            "time": "2026-11-09T04:24:28+00:00"
+            "time": "2026-11-23T15:44:49+00:00"
         },
         {
             "name": "wp-cli/mustangostang-spyc",
@@ -4326,23 +4384,22 @@
         },
         {
             "name": "wp-cli/php-cli-tools",
-            "version": "v0.13.2",
+            "version": "v0.13.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/php-cli-tools.git",
-                "reference": "5bd08e633ef3be1e21834a971e4c424fafd4f8f5"
+                "reference": "5fb35fc827168f88bc328cbb103ef0a9c7e9e277"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/php-cli-tools/zipball/5bd08e633ef3be1e21834a971e4c424fafd4f8f5",
-                "reference": "5bd08e633ef3be1e21834a971e4c424fafd4f8f5",
+                "url": "https://api.github.com/repos/wp-cli/php-cli-tools/zipball/5fb35fc827168f88bc328cbb103ef0a9c7e9e277",
+                "reference": "5fb35fc827168f88bc328cbb103ef0a9c7e9e277",
                 "shasum": ""
             },
             "require": {
                 "php": ">= 7.2.24"
             },
             "require-dev": {
-                "roave/security-advisories": "dev-latest",
                 "wp-cli/wp-cli-tests": "^5"
             },
             "type": "library",
@@ -4383,9 +4440,9 @@
             ],
             "support": {
                 "issues": "https://github.com/wp-cli/php-cli-tools/issues",
-                "source": "https://github.com/wp-cli/php-cli-tools/tree/v0.13.2"
+                "source": "https://github.com/wp-cli/php-cli-tools/tree/v0.13.3"
             },
-            "time": "2026-10-07T11:43:52+00:00"
+            "time": "2026-11-23T15:44:53+00:00"
         },
         {
             "name": "wp-cli/rewrite-command",
@@ -4393,12 +4450,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/rewrite-command.git",
-                "reference": "b514790b48d2fc55d630cc77e74d2cd90f7b93ef"
+                "reference": "fd296c59e537d553ae33bd381d801ad5772e293d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/rewrite-command/zipball/b514790b48d2fc55d630cc77e74d2cd90f7b93ef",
-                "reference": "b514790b48d2fc55d630cc77e74d2cd90f7b93ef",
+                "url": "https://api.github.com/repos/wp-cli/rewrite-command/zipball/fd296c59e537d553ae33bd381d801ad5772e293d",
+                "reference": "fd296c59e537d553ae33bd381d801ad5772e293d",
                 "shasum": ""
             },
             "require": {
@@ -4447,7 +4504,7 @@
                 "issues": "https://github.com/wp-cli/rewrite-command/issues",
                 "source": "https://github.com/wp-cli/rewrite-command/tree/main"
             },
-            "time": "2026-11-09T04:24:36+00:00"
+            "time": "2026-11-23T15:45:00+00:00"
         },
         {
             "name": "wp-cli/role-command",
@@ -4455,12 +4512,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/role-command.git",
-                "reference": "f7f5ebdeeb81d7340920f74dc8bf277f060d96d4"
+                "reference": "61f450fe6bf8487cf4f3bd8686b5cad59dfd7391"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/role-command/zipball/f7f5ebdeeb81d7340920f74dc8bf277f060d96d4",
-                "reference": "f7f5ebdeeb81d7340920f74dc8bf277f060d96d4",
+                "url": "https://api.github.com/repos/wp-cli/role-command/zipball/61f450fe6bf8487cf4f3bd8686b5cad59dfd7391",
+                "reference": "61f450fe6bf8487cf4f3bd8686b5cad59dfd7391",
                 "shasum": ""
             },
             "require": {
@@ -4514,7 +4571,7 @@
                 "issues": "https://github.com/wp-cli/role-command/issues",
                 "source": "https://github.com/wp-cli/role-command/tree/main"
             },
-            "time": "2026-11-09T04:24:37+00:00"
+            "time": "2026-11-23T15:45:02+00:00"
         },
         {
             "name": "wp-cli/scaffold-command",
@@ -4522,12 +4579,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/scaffold-command.git",
-                "reference": "12391865aaa11b96bf040e20e0558d619b7dafd0"
+                "reference": "81a17c90bb41e04b3efc5fdde4195ad490529b9b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/scaffold-command/zipball/12391865aaa11b96bf040e20e0558d619b7dafd0",
-                "reference": "12391865aaa11b96bf040e20e0558d619b7dafd0",
+                "url": "https://api.github.com/repos/wp-cli/scaffold-command/zipball/81a17c90bb41e04b3efc5fdde4195ad490529b9b",
+                "reference": "81a17c90bb41e04b3efc5fdde4195ad490529b9b",
                 "shasum": ""
             },
             "require": {
@@ -4586,7 +4643,7 @@
                 "issues": "https://github.com/wp-cli/scaffold-command/issues",
                 "source": "https://github.com/wp-cli/scaffold-command/tree/main"
             },
-            "time": "2026-11-09T04:24:39+00:00"
+            "time": "2026-11-24T14:51:16+00:00"
         },
         {
             "name": "wp-cli/search-replace-command",
@@ -4594,12 +4651,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/search-replace-command.git",
-                "reference": "518134643d3a6e4b55b983b12275dc810a304205"
+                "reference": "17063d6f6ba50fece2c7ba437e70a332e3881327"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/search-replace-command/zipball/518134643d3a6e4b55b983b12275dc810a304205",
-                "reference": "518134643d3a6e4b55b983b12275dc810a304205",
+                "url": "https://api.github.com/repos/wp-cli/search-replace-command/zipball/17063d6f6ba50fece2c7ba437e70a332e3881327",
+                "reference": "17063d6f6ba50fece2c7ba437e70a332e3881327",
                 "shasum": ""
             },
             "require": {
@@ -4647,7 +4704,7 @@
                 "issues": "https://github.com/wp-cli/search-replace-command/issues",
                 "source": "https://github.com/wp-cli/search-replace-command/tree/main"
             },
-            "time": "2026-11-18T06:34:24+00:00"
+            "time": "2026-11-23T15:45:09+00:00"
         },
         {
             "name": "wp-cli/server-command",
@@ -4655,12 +4712,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/server-command.git",
-                "reference": "2eb8a38efd41f6d0214323881e7675ccd5c6fa12"
+                "reference": "da7ebdffdd4f3c19ee1e5bfc74b2acbc91b99120"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/server-command/zipball/2eb8a38efd41f6d0214323881e7675ccd5c6fa12",
-                "reference": "2eb8a38efd41f6d0214323881e7675ccd5c6fa12",
+                "url": "https://api.github.com/repos/wp-cli/server-command/zipball/da7ebdffdd4f3c19ee1e5bfc74b2acbc91b99120",
+                "reference": "da7ebdffdd4f3c19ee1e5bfc74b2acbc91b99120",
                 "shasum": ""
             },
             "require": {
@@ -4707,7 +4764,7 @@
                 "issues": "https://github.com/wp-cli/server-command/issues",
                 "source": "https://github.com/wp-cli/server-command/tree/main"
             },
-            "time": "2026-11-09T04:24:43+00:00"
+            "time": "2026-11-23T15:45:11+00:00"
         },
         {
             "name": "wp-cli/shell-command",
@@ -4715,12 +4772,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/shell-command.git",
-                "reference": "d2cb1e5297603422f5457f14b155882845636e15"
+                "reference": "f653e6d81b71898aad0479ccd645f3b9a6111edc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/shell-command/zipball/d2cb1e5297603422f5457f14b155882845636e15",
-                "reference": "d2cb1e5297603422f5457f14b155882845636e15",
+                "url": "https://api.github.com/repos/wp-cli/shell-command/zipball/f653e6d81b71898aad0479ccd645f3b9a6111edc",
+                "reference": "f653e6d81b71898aad0479ccd645f3b9a6111edc",
                 "shasum": ""
             },
             "require": {
@@ -4765,7 +4822,7 @@
                 "issues": "https://github.com/wp-cli/shell-command/issues",
                 "source": "https://github.com/wp-cli/shell-command/tree/main"
             },
-            "time": "2026-11-09T04:24:44+00:00"
+            "time": "2026-11-23T15:45:13+00:00"
         },
         {
             "name": "wp-cli/site-health-command",
@@ -4773,12 +4830,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/site-health-command.git",
-                "reference": "f7bedd6fdf6da53b7f4dd45807b04f4c7a790cd6"
+                "reference": "d4b800690ea69172c80d37a31b2ce3df2db89200"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/site-health-command/zipball/f7bedd6fdf6da53b7f4dd45807b04f4c7a790cd6",
-                "reference": "f7bedd6fdf6da53b7f4dd45807b04f4c7a790cd6",
+                "url": "https://api.github.com/repos/wp-cli/site-health-command/zipball/d4b800690ea69172c80d37a31b2ce3df2db89200",
+                "reference": "d4b800690ea69172c80d37a31b2ce3df2db89200",
                 "shasum": ""
             },
             "require": {
@@ -4819,7 +4876,7 @@
                 "issues": "https://github.com/wp-cli/site-health-command/issues",
                 "source": "https://github.com/wp-cli/site-health-command/tree/main"
             },
-            "time": "2026-11-09T04:24:46+00:00"
+            "time": "2026-11-23T15:45:16+00:00"
         },
         {
             "name": "wp-cli/super-admin-command",
@@ -4827,12 +4884,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/super-admin-command.git",
-                "reference": "9b4a803d93d58c5746500ae00ffc65fcce3738ba"
+                "reference": "0415b3c8d89d52b2166c2395b76773d0e1f68cf4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/super-admin-command/zipball/9b4a803d93d58c5746500ae00ffc65fcce3738ba",
-                "reference": "9b4a803d93d58c5746500ae00ffc65fcce3738ba",
+                "url": "https://api.github.com/repos/wp-cli/super-admin-command/zipball/0415b3c8d89d52b2166c2395b76773d0e1f68cf4",
+                "reference": "0415b3c8d89d52b2166c2395b76773d0e1f68cf4",
                 "shasum": ""
             },
             "require": {
@@ -4881,7 +4938,7 @@
                 "issues": "https://github.com/wp-cli/super-admin-command/issues",
                 "source": "https://github.com/wp-cli/super-admin-command/tree/main"
             },
-            "time": "2026-11-09T04:24:47+00:00"
+            "time": "2026-11-23T15:45:18+00:00"
         },
         {
             "name": "wp-cli/widget-command",
@@ -4889,12 +4946,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/widget-command.git",
-                "reference": "4838d3caf815da1bb0d0f5167c0d14b422b45346"
+                "reference": "4183ba2a645b0f92b3d983bdf2b2d157f53a8844"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/widget-command/zipball/4838d3caf815da1bb0d0f5167c0d14b422b45346",
-                "reference": "4838d3caf815da1bb0d0f5167c0d14b422b45346",
+                "url": "https://api.github.com/repos/wp-cli/widget-command/zipball/4183ba2a645b0f92b3d983bdf2b2d157f53a8844",
+                "reference": "4183ba2a645b0f92b3d983bdf2b2d157f53a8844",
                 "shasum": ""
             },
             "require": {
@@ -4952,7 +5009,7 @@
                 "issues": "https://github.com/wp-cli/widget-command/issues",
                 "source": "https://github.com/wp-cli/widget-command/tree/main"
             },
-            "time": "2026-11-09T04:24:48+00:00"
+            "time": "2026-11-23T15:45:20+00:00"
         },
         {
             "name": "wp-cli/wp-cli",
@@ -4960,12 +5017,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/wp-cli.git",
-                "reference": "bddd8ae06ab47979c2cbe7e3ef3cd403e3db01ff"
+                "reference": "dc9df327f59e3b633a5bffae7165b111feedebab"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/wp-cli/zipball/bddd8ae06ab47979c2cbe7e3ef3cd403e3db01ff",
-                "reference": "bddd8ae06ab47979c2cbe7e3ef3cd403e3db01ff",
+                "url": "https://api.github.com/repos/wp-cli/wp-cli/zipball/dc9df327f59e3b633a5bffae7165b111feedebab",
+                "reference": "dc9df327f59e3b633a5bffae7165b111feedebab",
                 "shasum": ""
             },
             "require": {
@@ -5037,7 +5094,7 @@
                 "issues": "https://github.com/wp-cli/wp-cli/issues",
                 "source": "https://github.com/wp-cli/wp-cli"
             },
-            "time": "2026-11-19T09:39:03+00:00"
+            "time": "2026-11-27T15:10:05+00:00"
         },
         {
             "name": "wp-cli/wp-cli-bundle",
@@ -5045,12 +5102,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/wp-cli-bundle.git",
-                "reference": "d00f9da89edf7be28a0d6679373b4ae273400fb0"
+                "reference": "f7bd113260cfebbc46449d481413f6932a851372"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/wp-cli-bundle/zipball/d00f9da89edf7be28a0d6679373b4ae273400fb0",
-                "reference": "d00f9da89edf7be28a0d6679373b4ae273400fb0",
+                "url": "https://api.github.com/repos/wp-cli/wp-cli-bundle/zipball/f7bd113260cfebbc46449d481413f6932a851372",
+                "reference": "f7bd113260cfebbc46449d481413f6932a851372",
                 "shasum": ""
             },
             "require": {
@@ -5086,6 +5143,7 @@
                 "wp-cli/wp-cli": "dev-main"
             },
             "require-dev": {
+                "symfony/finder": "^5.4",
                 "wp-cli/package-command": "^3",
                 "wp-cli/wp-cli-tests": "^5.4.0"
             },
@@ -5118,7 +5176,7 @@
                 "issues": "https://github.com/wp-cli/wp-cli-bundle/issues",
                 "source": "https://github.com/wp-cli/wp-cli-bundle"
             },
-            "time": "2026-11-19T16:34:07+00:00"
+            "time": "2026-11-27T08:14:01+00:00"
         },
         {
             "name": "wp-cli/wp-config-transformer",
@@ -5126,12 +5184,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/wp-cli/wp-config-transformer.git",
-                "reference": "9627eacc7e8c78f31c70b1fbf2507c3e539ceac3"
+                "reference": "2cc47698c98bb3d991cb4da0150b8ace27c40c3c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wp-cli/wp-config-transformer/zipball/9627eacc7e8c78f31c70b1fbf2507c3e539ceac3",
-                "reference": "9627eacc7e8c78f31c70b1fbf2507c3e539ceac3",
+                "url": "https://api.github.com/repos/wp-cli/wp-config-transformer/zipball/2cc47698c98bb3d991cb4da0150b8ace27c40c3c",
+                "reference": "2cc47698c98bb3d991cb4da0150b8ace27c40c3c",
                 "shasum": ""
             },
             "require": {
@@ -5168,7 +5226,7 @@
                 "issues": "https://github.com/wp-cli/wp-config-transformer/issues",
                 "source": "https://github.com/wp-cli/wp-config-transformer/tree/main"
             },
-            "time": "2026-11-18T09:05:30+00:00"
+            "time": "2026-11-23T15:45:35+00:00"
         },
         {
             "name": "wpackagist-plugin/advanced-gutenberg",

@@ -166,7 +166,7 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/ColbyCommunications/colby-college-theme-inertia",
-                "reference": "9f9f42d9a0c4f4c415c0f407c10e54add9807357"
+                "reference": "7744fb2ee068e300b1ce1a6a2fddc9c06f0f7562"
             },
             "require": {
                 "boxybird/inertia-wordpress": "^0.5.6",
@@ -184,7 +184,7 @@
             "keywords": [
                 "wordpress"
             ],
-            "time": "2026-12-02T12:12:42+00:00"
+            "time": "2026-12-02T12:30:19+00:00"
         },
         {
             "name": "colbycommunications/colby-its-status",

@@ -7,11 +7,11 @@ name: app
 # The runtime the application uses.
 type: "php:8.5"
 
-size: M
+size: L
 
 # Configuration of the build of the application.
 build:
-    flavor: composer
+  flavor: composer
 
 # The relationships of the application with services or other applications.
 # The left-hand side is the name of the relationship as it will be exposed
@@ -42,9 +42,6 @@ web:
 runtime:
   extensions: 
     - readline
-  sizing_hints:
-    request_memory: 45     # Default is 45 MB (can lower to ~30 if needed, minimum 10)
-    reserved_memory: 70    # Default is 70 MB (minimum allowed)
 
 dependencies:
   php:

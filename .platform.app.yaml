@@ -7,7 +7,7 @@ name: app
 # The runtime the application uses.
 type: "php:8.5"
 
-size: L
+size: M
 
 # Configuration of the build of the application.
 build:
@@ -42,6 +42,9 @@ web:
 runtime:
   extensions: 
     - readline
+  sizing_hints:
+    request_memory: 25     # Raises staging from 4 to 7 workers ((256 - 70) / 25 = 7)
+    reserved_memory: 70
 
 dependencies:
   php:

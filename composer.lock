@@ -166,7 +166,7 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/ColbyCommunications/colby-college-theme-inertia",
-                "reference": "7744fb2ee068e300b1ce1a6a2fddc9c06f0f7562"
+                "reference": "84148852247c8479f1d64819965e2d10c6f6579d"
             },
             "require": {
                 "boxybird/inertia-wordpress": "^0.5.6",
@@ -184,7 +184,7 @@
             "keywords": [
                 "wordpress"
             ],
-            "time": "2026-12-02T12:30:19+00:00"
+            "time": "2026-12-03T21:54:10+00:00"
         },
         {
             "name": "colbycommunications/colby-its-status",
@@ -459,12 +459,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/composer/composer.git",
-                "reference": "7d519e57e48c87bb871431940b7cd2564571fca4"
+                "reference": "e9fcd9bf917d793d52c3497dadd939395b3e3491"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/composer/composer/zipball/7d519e57e48c87bb871431940b7cd2564571fca4",
-                "reference": "7d519e57e48c87bb871431940b7cd2564571fca4",
+                "url": "https://api.github.com/repos/composer/composer/zipball/e9fcd9bf917d793d52c3497dadd939395b3e3491",
+                "reference": "e9fcd9bf917d793d52c3497dadd939395b3e3491",
                 "shasum": ""
             },
             "require": {
@@ -567,7 +567,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-11-30T14:17:26+00:00"
+            "time": "2026-12-03T16:55:57+00:00"
         },
         {
             "name": "composer/installers",
@@ -1952,12 +1952,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/phpseclib/phpseclib.git",
-                "reference": "ed8ef6cfee849d20fdde6e2dcf79bf37a2b47c6d"
+                "reference": "51ba80b1be84a94fa97b6ba6915ced794f9e0b06"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phpseclib/phpseclib/zipball/ed8ef6cfee849d20fdde6e2dcf79bf37a2b47c6d",
-                "reference": "ed8ef6cfee849d20fdde6e2dcf79bf37a2b47c6d",
+                "url": "https://api.github.com/repos/phpseclib/phpseclib/zipball/51ba80b1be84a94fa97b6ba6915ced794f9e0b06",
+                "reference": "51ba80b1be84a94fa97b6ba6915ced794f9e0b06",
                 "shasum": ""
             },
             "require": {
@@ -2054,7 +2054,7 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-12-01T17:21:36+00:00"
+            "time": "2026-12-03T16:02:03+00:00"
         },
         {
             "name": "psr/container",

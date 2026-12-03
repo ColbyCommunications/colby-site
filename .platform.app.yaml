@@ -42,6 +42,9 @@ web:
 runtime:
   extensions: 
     - readline
+  sizing_hints:
+    request_memory: 45     # Default is 45 MB (can lower to ~30 if needed, minimum 10)
+    reserved_memory: 70    # Default is 70 MB (minimum allowed)
 
 dependencies:
   php:

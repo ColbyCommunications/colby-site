@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "505622b3319d6fa42bd9cb345bc5d6cc",
+    "content-hash": "50c5ddda585ac46f2cab0f12215b3e60",
     "packages": [
         {
             "name": "boxybird/inertia-wordpress",
@@ -162,7 +162,7 @@
         },
         {
             "name": "colbycommunications/colby-college-theme-inertia",
-            "version": "dev-dev",
+            "version": "1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/ColbyCommunications/colby-college-theme-inertia",
@@ -6637,9 +6637,7 @@
     "packages-dev": [],
     "aliases": [],
     "minimum-stability": "dev",
-    "stability-flags": {
-        "colbycommunications/colby-college-theme-inertia": 20
-    },
+    "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {},

@@ -11,7 +11,7 @@ size: M
 
 # Configuration of the build of the application.
 build:
-  flavor: composer
+    flavor: composer
 
 # The relationships of the application with services or other applications.
 # The left-hand side is the name of the relationship as it will be exposed
@@ -42,9 +42,6 @@ web:
 runtime:
   extensions: 
     - readline
-  sizing_hints:
-    request_memory: 25     # Raises staging from 4 to 7 workers ((256 - 70) / 25 = 7)
-    reserved_memory: 70
 
 dependencies:
   php:
